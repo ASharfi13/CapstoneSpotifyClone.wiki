@@ -89,27 +89,28 @@ Welcome to the CapstoneSpotifyClone wiki!
 ### Viewing Songs
 * As an unauthorized and unregistered user, I should be able to see a collection of "Top" songs and albums on the landing page.
     * If I were to click on a Song:
-        * I should see the audio player start playing the song. I should be able to skip to the next song or go to a previous song using the `forward` and `previouos` icons on the audio player. I should be able to adjust the volume on the audio player.
+        * I should see the audio player start playing the song. I should be able to adjust the volume on the audio player. I should be able to skip forward in the same song or backward in the same song. 
 
 ### Adding a New Song
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `Add New Song`.
+* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `Drop New Song`.
     * If I click on that link:
         * I should be redirected to a form page that has title input and two plus buttons, where if the user clicks on the button with the music symbol they will be asked to upload an mp3 file. If the use clicks on the button with the camera icon, they will be asked to upload a cover image file.
         * If title is not provided or a file that is not an mp3/image file is uploaded, I should see the correct error validation messages and a message explaining that only mp3/image files are allowed to be uploaded.
-        * Upon successful upload of a new song, I should be redirected to the "My Music" page that displays all of the songs and albums added by the user at `"/music/:username"`
+        * Upon successful upload of a new song, I should be redirected to the landing page that displays all of the songs and albums. 
 
 ### Updating A Song
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `My Music`.
-    * If I click on that link:
-        * I should be redirected to the "My Music" page where next to the like, 'heart', button on a song card there should be a three dots button. If I click on that button, a small drop-down should appear with "Update" as an option.
-        * If I click on "Update", I should be redirected to a form where I can change the title of the song or upload a new mp3 file. All the original inputs should populate the entries.
-        * If title is not provided or a file that is not an mp3 file is uploaded, I should see the correct error validation messages and a message explaining that only mp3 files are allowed to be uploaded.
-        * After successfuly updating the song, I should be able to click on a `Submit` button and be redirected to the "My Music" page where the newly updated song will display the updated information.
+* As a logged in user, I should be able to see all of the songs on the landing page and can distinguish which song is mine via the appearance of three dots at the bottom of the song.
+    * If I click on the three dots:
+        * I should see a link that says "Update". 
+        * If I click on "Update", I should be redirected to a form where I can change the title of the song, cover image of the song, and even  upload a new mp3 file. All the original text inputs should populate the entries. The cover img and mp3 file input will not be populated, however, if those are not changed no error will be thrown and they will remain the same after submission (a message will be present on the form to inform the User of this). 
+        * If a new title is not provided and the input is left blank, I should see the correct error validation messages and a message explaining that a title is required.
+        * After successfully updating the song, I should be able to click on a `Submit` button and be redirected to the landing page where the newly updated song will display the updated information.
 
 ### Deleting A Song
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `My Music`.
-    * I should be redirected to the "My Music" page where next to the like, 'heart', button there should be a three dots button. If I click on that button, a small drop-down should appear with "Delete" as an option.
-    * If I click on "Delete", a modal should appear asking if I am sure I want to delete the song. If I click on "No", the modal should disappear from the screen and the song should remain on the page. If I click on "Yes", the modal should disappear and the song should not be on the page or anywhere else on the site.
+* As a logged in user, I should be able to see all of the songs on the landing page and can distinguish which song is mine via the appearance of three dots at the bottom of the song.
+    *  If I click on the three dots:
+        * I should see a link that says "Delete". 
+    * If I click on "Delete", a modal should appear asking if I am sure I want to delete the song. If I click on "No", the modal should disappear from the screen and the song should remain on the page. If I click on "Yes", the modal should disappear and I will remain at the landing page where the song should not be on the page or anywhere else on the site.
 
 ## Albums
 ### Viewing Albums
@@ -121,52 +122,53 @@ Welcome to the CapstoneSpotifyClone wiki!
     * If I own an Album, underneath all of the songs will be a plus sign where if I click on the plus button, I should be able to add a new song to the album I added.
 
 ### Adding A New Album
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `Add New Album`.
+* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `Drop New Album`.
     * If I click on that link:
         * I should be redirected to a form page that has a title input, a genre input that is a drop-down of various genre options, and a plus button with a camera icon where if the user clicks on the button they will be asked to upload a cover img file.
         * If title is not provided, a genre is not selected, or a file that is not an image is uploaded, I should see the correct error validation messages and a message explaining that only image files are allowed to be uploaded.
         * Upon successful upload of a new album, I should be redirected to the new Album Details page for the new album page that is empty and be able to add new songs to the Album `"/albums/:albumId"`.
 
 ### Updating An Album
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `My Music`.
-    * If I click on that link:
-        * I should be redirected to the "My Music" page where on the Album card there should be a three dots button. If I click on that button, a small drop-down should appear with "Update" as an option.
-        * If I click on "Update", I should be redirected to a form where I can change the title of the album, genre of the album, or upload a new cover img file. All of the original inputs should populate the entries.
-        * If title is not provided, a genre is not selected, or a file that is not an image is uploaded, I should see the correct error validation messages and a message explaining that only image files are allowed to be uploaded.
+* As a logged in user, I should be able to see all of the songs on the landing page and can distinguish which song is mine via the appearance of three dots at the bottom of the song.
+    *  If I click on the three dots:
+        * I should see a link that says "Update". 
+        * If I click on "Update", I should be redirected to a form where I can change the title of the album, genre of the album, or upload a new cover img file. All of the original text/selection inputs should populate the entries.
+        * If title is not provided or a genre is not selected and both are left blank, I should see the correct error validation messages and a message explaining that only those inputs are required in order for successful submission. The cover img and mp3 file input will not be populated, however, if those are not changed no error will be thrown and they will remain the same after submission (a message will be present on the form to inform the User of this). 
         * After successfuly updating the album, I should be able to click on a `Submit` button and be redirected to the Album details page where the newly updated Album will display the updated information.
 
 ### Deleting An Album
-* As a logged in user, I should be able to click on my username on the top right corner of the navigation bar and see a link that says `My Music`.
-    * I should be redirected to the "My Music" page where on Album card there should be a three dots button. If I click on that button, a small drop-down should appear with "Delete" as an option.
-    * If I click on "Delete", a modal should appear asking if I am sure I want to delete the song. If I click on "No", the modal should disappear from the screen and the album should remain on the page. If I click on "Yes", the modal should disappear and the album should not be on the page and all of the associated songs should be deleted and not be anywhere on the site.
+*  As a logged in user, I should be able to see all of the songs on the landing page and can distinguish which song is mine via the appearance of three dots at the bottom of the song.
+    *  If I click on the three dots:
+        * I should see a link that says "Delete". 
+    * If I click on "Delete", a modal should appear asking if I am sure I want to delete the song. If I click on "No", the modal should disappear from the screen and the album should remain on the page. If I click on "Yes", the modal should disappear and I should remain on the landing page where the album should not be on the page and all of the associated songs should be deleted and not be anywhere on the site.
 
 ## Likes
 
 ### Adding A Song to "Liked Songs"
-* As a logged in user, I should be able to see a heart icon on each song card on every page where a song is displayed, such as the landing page, Album details page, and My Music page.
-    * If I click on the heart icon:
-        * I should be able to see an animation that indicates that the song was added to the default liked songs playlist.
+* As a logged in user, I should be able to see a heart icon on each song card on the following pages where a song is displayed, such as the landing page, Album details page, and playlist details page.
+    * If I click on the empty heart icon:
+        * I should be able to see the heart change to a full heart which indicates that the song was added to the default liked songs playlist.
 
 ### Viewing Liked Songs
-* As a logged in user, I should be able to click on my username at the top right corner of the navigation bar and see a drop-down menu with a link that says `Liked Songs`.
-    * If I click on the link:
+* As a logged in user, I should see a default "liked songs" playlist at the top left corner of the "My Playlists" section. 
+    * If I click on the Liked Songs playlist card:
         * I should be redirected to the Liked Songs at `"/liked_songs"` page where all of the songs that have been liked appear.
 
 ### Removing a Song from "Liked Song"
-* As a logged in user, anywhere that the song cards are visible, the heart icon will be visible and if a song is "liked", the icon will be filled with color.
+* As a logged in user, anywhere that the like button is visible on the song cards, if a song is "liked", the heart icon will be filled with white.
     * If I click on the heart icon while its filled with color, the heart icon will not be filled with color anymore to indicate that the song has been removed from the default Liked Songs playlist.
 
 ## Playlists
 
 ### Creating A New Playlist
-* As a logged in user, I should be able to click on my username at the top right corner of the navigation bar and see a drop-down with a link that reads `Create New Playlist`
-    * If I click on that link:
+* As a logged in user, I should be able to see on a plus button at the bottom of the "My Playlists" section. 
+    * If I click on that button:
         * I should be redirected to a form page that asks for a title input and a file upload button where I can upload a cover image for the playlist.
         * If title is not provided or a file that is not an image is uploaded, I should see the correct error validation messages and a message explaining that only image files are allowed to be uploaded.
         * After successful submission of the form, I should be redirected to the new playlist details at `"/playlists/:playlistId"`.
 
 ### Viewing A Playlist
-* As a logged in user, I should be able to see a side-bar with all of the created playlist names as links.
-    * If I click on a playlist name:
+* As a logged in user, I should be able to see a side section on the left with all of my created playlist cards, each including the cover img and title.
+    * If I click on a playlist card:
         * I should be redirected to the Playlist details page and all of the songs for that playlist should be shown.
 
