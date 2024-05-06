@@ -21,7 +21,7 @@ Welcome to the CapstoneSpotifyClone wiki!
 
 ### 4. Playlists
 
-* Logged-In users should be able to create, update, and delete their playlist title and cover image.
+* Logged-In users should be able to create and delete their playlists.
 
 ## Bonus Features
 
@@ -171,4 +171,10 @@ Welcome to the CapstoneSpotifyClone wiki!
 * As a logged in user, I should be able to see a side section on the left with all of my created playlist cards, each including the cover img and title.
     * If I click on a playlist card:
         * I should be redirected to the Playlist details page and all of the songs for that playlist should be shown.
+
+### Deleting A Playlist 
+* As a logged-in user, I should see a minus button near the playlist description. 
+    * If I click on the minus button: 
+        * I should see a modal appear asking if I am sure I want to delete the playlist, this modal will include the playlist's name. If I 
+          click "No", the modal will disappear and the playlist will remain. If I click "Yes", the modal will disappear and I will be re-directed to the landing page where the playlist card will no longer appear. 
 
