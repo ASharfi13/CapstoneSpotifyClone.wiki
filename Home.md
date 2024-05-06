@@ -28,9 +28,6 @@ Welcome to the CapstoneSpotifyClone wiki!
 ### 5. Search
 * Unauthorized and unregistered users can search for songs on the application with a search bar.
 
-### 6. Share
-* Logged-In users can share songs and albums with their friends via a link. 
-
 # Wireframes 
 
 ### Landing Page 
